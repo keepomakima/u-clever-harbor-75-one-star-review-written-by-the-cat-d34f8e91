@@ -18,10 +18,12 @@ from pathlib import Path
 
 ENTRY = "One star. Ticket #47: sunbeam stolen mid-call. Evidence: warm keyboard, zero laps. Ruling: the human is the pet now."
 
+ENTRY_FILENAME = "entry.txt"
+
 
 def write_entry(entry: str, out_dir: Path) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "entry.txt").write_text(entry + "\n", encoding="utf-8")
+    (out_dir / ENTRY_FILENAME).write_text(entry + "\n", encoding="utf-8")
 
 
 def main() -> int:
